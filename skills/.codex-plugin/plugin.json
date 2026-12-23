@@ -1,0 +1,6 @@
+{
+  "name": "security-audit",
+  "description": "Review code changes and audit codebases for security issues.",
+  "version": "1.0.0",
+  "skills": "./"
+}

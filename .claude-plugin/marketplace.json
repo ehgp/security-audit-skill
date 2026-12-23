@@ -1,0 +1,14 @@
+{
+  "name": "ehgp-security-audit-skill",
+  "owner": {
+    "name": "ehgp"
+  },
+  "plugins": [
+    {
+      "name": "security-audit",
+      "description": "Review code changes and audit codebases for security issues.",
+      "source": "./"
+    }
+  ],
+  "description": "Review code changes and audit codebases for security issues."
+}
